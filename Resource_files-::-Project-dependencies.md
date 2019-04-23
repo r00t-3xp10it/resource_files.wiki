@@ -11,7 +11,18 @@
 | [brute_force.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/brute_force.rc) | metasploit ; nmap ; freevulnsearch.nse |
 | [post_exploitation.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/post_exploitation.rc) | metasploit ; nmap ; freevulnsearch.nse ; enum_protections.rb ; SCRNSAVE_T1180_persistence.rb ; linux_hostrecon.rb |
 
-<br /><br />
+<br /><br /><br />
+
+## Install dependencies (install.sh)
+```
+  git clone https://github.com/r00t-3xp10it/resource_files.git
+  cd resource_files && cd aux
+  sudo chmod +x install.sh
+  sudo ./install.sh
+```
+![pic](https://i.imgur.com/zcAppAY.png)
+
+<br /><br /><br />
 
 ## Install dependencies (manually)
 - **freevulnsearch.nse (nmap)**
