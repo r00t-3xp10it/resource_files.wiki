@@ -13,8 +13,8 @@
 
 <br /><br />
 
-## Install dependencie (freevulnsearch.nse)
-
+## Install dependencies (manually)
+- **freevulnsearch.nse (nmap - nse)**
 ```
   sudo wget https://raw.githubusercontent.com/OCSAF/freevulnsearch/master/freevulnsearch.nse
   sudo cp freevulnsearch.nse /usr/share/nmap/scripts/freevulnsearch.nse
@@ -23,8 +23,7 @@
 
 <br />
 
-## Install dependencie (enum_protections.rb)
-
+- **enum_protections.rb (metasploit - rb)**
 ```
   sudo service postgresql start
   sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/aux/enum_protections.rb
@@ -35,8 +34,7 @@
 
 <br />
 
-## Install dependencie (SCRNSAVE_T1180_persistence.rb)
-
+- **SCRNSAVE_T1180_persistence.rb (metasploit - rb)
 ```
   sudo service postgresql start
   sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/aux/SCRNSAVE_T1180_persistence.rb
@@ -47,8 +45,7 @@
 
 <br />
 
-## Install dependencie (linux_hostrecon.rb)
-
+- **linux_hostrecon.rb (metasploit - rb)
 ```
   sudo service postgresql start
   sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/aux/linux_hostrecon.rb
