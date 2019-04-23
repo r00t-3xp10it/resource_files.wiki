@@ -25,7 +25,7 @@
 <br />
 
 - **enum_protections.rb (metasploit)**
-  - **Description:** metasploit post-exploitation to enumerate target system protections (AV|UAC|DEP|ASLR|FIREWALL)
+  - **Description:** metasploit post-exploitation to enumerate target system protections
 ```
   sudo service postgresql start
   sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/aux/enum_protections.rb
@@ -37,7 +37,7 @@
 <br />
 
 - **SCRNSAVE_T1180_persistence.rb (metasploit)**
-  - **Description:** metasploit post-exploitation to persiste a payload in target system **(MITRE ATT&CK T1180)**
+  - **Description:** metasploit post-exploitation to persiste a payload in target system
 ```
   sudo service postgresql start
   sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/aux/SCRNSAVE_T1180_persistence.rb
@@ -49,7 +49,7 @@
 <br />
 
 - **linux_hostrecon.rb (metasploit)**
-  - **Description:** Metasploit post-exploitation to enumerate target system information **(linux distros)**
+  - **Description:** Metasploit post-exploitation to enumerate target system information
 ```
   sudo service postgresql start
   sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/aux/linux_hostrecon.rb
