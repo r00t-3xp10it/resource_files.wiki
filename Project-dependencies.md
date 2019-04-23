@@ -1,4 +1,4 @@
-## Project dependencies
+## Resource_files - Project dependencies
 
 | script | dependencies |
 |-------|---|
@@ -30,7 +30,7 @@
   sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/aux/enum_protections.rb
   path=$(locate modules/post/windows/recon | grep -v '\doc' | grep -v '\documentation' | head -n 1)
   sudo cp enum_protections.rb $path/enum_protections.rb
-  sudo msfconsole -q -x 'db_status;reload_all'
+  sudo msfconsole -q -x 'db_status;reload_all;exit -y'
 ```
 
 <br />
@@ -42,7 +42,7 @@
   sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/aux/SCRNSAVE_T1180_persistence.rb
   path=$(locate modules/post/windows/escalate | grep -v '\doc' | grep -v '\documentation' | head -n 1)
   sudo cp SCRNSAVE_T1180_persistence.rb $path/SCRNSAVE_T1180_persistence.rb
-  sudo msfconsole -q -x 'db_status;reload_all'
+  sudo msfconsole -q -x 'db_status;reload_all;exit -y'
 ```
 
 <br />
@@ -54,5 +54,5 @@
   sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/aux/linux_hostrecon.rb
   path=$(locate modules/post/linux/gather | grep -v '\doc' | grep -v '\documentation' | head -n 1)
   sudo cp linux_hostrecon.rb $path/linux_hostrecon.rb
-  sudo msfconsole -q -x 'db_status;reload_all'
+  sudo msfconsole -q -x 'db_status;reload_all;exit -y'
 ```
