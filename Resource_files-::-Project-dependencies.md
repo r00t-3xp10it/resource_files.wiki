@@ -25,7 +25,7 @@
 <br />
 
 - **enum_protections.rb (metasploit)**
-  - **Description:** metasploit post-exploitation to enumerate target system protections **(AV|UAC|DEP|ASLR|FIREWALL)**
+  - **Description:** metasploit post-exploitation to enumerate target system protections (AV|UAC|DEP|ASLR|FIREWALL)
 ```
   sudo service postgresql start
   sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/aux/enum_protections.rb
