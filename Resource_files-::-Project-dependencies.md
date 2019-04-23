@@ -15,6 +15,7 @@
 
 ## Install dependencies (manually)
 - **freevulnsearch.nse (nmap)**
+  - **Description:** Nmap script to check for CVE's present in target system
 ```
   sudo wget https://raw.githubusercontent.com/OCSAF/freevulnsearch/master/freevulnsearch.nse
   sudo cp freevulnsearch.nse /usr/share/nmap/scripts/freevulnsearch.nse
@@ -24,6 +25,7 @@
 <br />
 
 - **enum_protections.rb (metasploit)**
+  - **Description:** metasploit post-exploitation to enumerate target system protections **(AV|UAC|DEP|ASLR|FIREWALL)**
 ```
   sudo service postgresql start
   sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/aux/enum_protections.rb
@@ -35,6 +37,7 @@
 <br />
 
 - **SCRNSAVE_T1180_persistence.rb (metasploit)**
+  - **Description:** metasploit post-exploitation to persiste a payload in target system **(MITRE ATT&CK T1180)**
 ```
   sudo service postgresql start
   sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/aux/SCRNSAVE_T1180_persistence.rb
@@ -46,6 +49,7 @@
 <br />
 
 - **linux_hostrecon.rb (metasploit)**
+  - **Description:** Metasploit post-exploitation to enumerate target system information **(linux distros)**
 ```
   sudo service postgresql start
   sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/aux/linux_hostrecon.rb
