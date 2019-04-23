@@ -2,14 +2,14 @@
 
 | script | dependencies |
 |-------|---|
-| [brute_force.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/brute_force.rc) | metasploit ; nmap ; freevulnsearch.nse |
 | [handler.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/handler.rc) | metasploit ; nmap |
 | [http_CVE.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/http_CVE.rc) | metasploit ; nmap ; freevulnsearch.nse |
 | [manage_db.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/manage_db.rc) | metasploit ; nmap ; freevulnsearch.nse |
 | [mssql_brute.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/mssql_brute.rc) | metasploit ; nmap |
 | [mysql_brute.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/mysql_brute.rc) | metaploit ; nmap |
-| [post_exploitation.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/post_exploitation.rc) | metasploit ; nmap ; freevulnsearch.nse ; enum_protections.rb ; SCRNSAVE_T1180_persistence.rb ; linux_hostrecon.rb |
 | [snmp_exploiter.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/snmp_exploiter.rc) | metasploit ; nmap |
+| [brute_force.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/brute_force.rc) | metasploit ; nmap ; freevulnsearch.nse |
+| [post_exploitation.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/post_exploitation.rc) | metasploit ; nmap ; freevulnsearch.nse ; enum_protections.rb ; SCRNSAVE_T1180_persistence.rb ; linux_hostrecon.rb |
 
 <br /><br />
 
