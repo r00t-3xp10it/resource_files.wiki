@@ -1,4 +1,3 @@
-## Project Dependencies
 
 | script | dependencies |
 |-------|---|
