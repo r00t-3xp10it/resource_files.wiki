@@ -2,7 +2,7 @@
 
 | script | dependencies |
 |-------|---|
-| [handler.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/handler.rc) | metasploit ; nmap |
+| [handler.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/handler.rc) | metasploit |
 | [mssql_brute.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/mssql_brute.rc) | metasploit ; nmap |
 | [mysql_brute.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/mysql_brute.rc) | metaploit ; nmap |
 | [snmp_exploiter.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/snmp_exploiter.rc) | metasploit ; nmap |
