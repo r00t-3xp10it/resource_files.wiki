@@ -1,0 +1,58 @@
+## Project dependencies
+
+| script | dependencies |
+|-------|---|
+| brute_force.rc | metasploit ; nmap ; freevulnsearch.nse |
+| handler.rc | metasploit ; nmap |
+| http_CVE.rc | metasploit ; nmap ; freevulnsearch.nse |
+| manage_db.rc | metasploit ; nmap ; freevulnsearch.nse |
+| mssql_brute.rc | metasploit ; nmap |
+| mysql_brute.rc | metaploit ; nmap |
+| post_exploitation.rc | metasploit ; nmap ; freevulnsearch.nse ; enum_protections.rb ; SCRNSAVE_T1180_persistence.rb ; linux_hostrecon.rb |
+| snmp_exploiter.rc | metasploit ; nmap |
+
+<br /><br />
+
+## Install dependencie (freevulnsearch.nse)
+
+```
+  sudo wget https://raw.githubusercontent.com/OCSAF/freevulnsearch/master/freevulnsearch.nse
+  sudo cp freevulnsearch.nse /usr/share/nmap/scripts/freevulnsearch.nse
+  sudo nmap --script-updatedb
+```
+
+<br />
+
+## Install dependencie (enum_protections.rb)
+
+```
+  sudo service postgresql start
+  sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/aux/enum_protections.rb
+  path=$(locate modules/post/windows/recon | grep -v '\doc' | grep -v '\documentation' | head -n 1)
+  sudo cp enum_protections.rb $path/enum_protections.rb
+  sudo msfconsole -q -x 'db_status;reload_all'
+```
+
+<br />
+
+## Install dependencie (SCRNSAVE_T1180_persistence.rb)
+
+```
+  sudo service postgresql start
+  sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/aux/SCRNSAVE_T1180_persistence.rb
+  path=$(locate modules/post/windows/escalate | grep -v '\doc' | grep -v '\documentation' | head -n 1)
+  sudo cp SCRNSAVE_T1180_persistence.rb $path/SCRNSAVE_T1180_persistence.rb
+  sudo msfconsole -q -x 'db_status;reload_all'
+```
+
+<br />
+
+## Install dependencie (linux_hostrecon.rb)
+
+```
+  sudo service postgresql start
+  sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/aux/linux_hostrecon.rb
+  path=$(locate modules/post/linux/gather | grep -v '\doc' | grep -v '\documentation' | head -n 1)
+  sudo cp linux_hostrecon.rb $path/linux_hostrecon.rb
+  sudo msfconsole -q -x 'db_status;reload_all'
+```
