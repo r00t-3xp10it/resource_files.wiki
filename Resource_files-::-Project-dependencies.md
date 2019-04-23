@@ -16,7 +16,7 @@
 ## Install dependencies (install.sh)
 ```
   git clone https://github.com/r00t-3xp10it/resource_files.git
-  cd resource_files && cd aux
+  cd resource_files/aux
   sudo chmod +x install.sh
   sudo ./install.sh
 ```
