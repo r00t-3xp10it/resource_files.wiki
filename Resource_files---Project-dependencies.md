@@ -1,4 +1,4 @@
-## Resource_files - Project dependencies
+## Project dependencies
 
 | script | dependencies |
 |-------|---|
