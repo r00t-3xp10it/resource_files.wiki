@@ -82,5 +82,5 @@
 ---
 <br />
 
-[Jump to wiki description](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files-%7C-Dependencies)
+[Jump to wiki description](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files-%7C-Dependencies#description)
 ### Suspicious Shell Activity @2019
