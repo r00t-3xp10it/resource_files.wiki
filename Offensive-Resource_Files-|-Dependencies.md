@@ -22,11 +22,11 @@
   sudo ./install.sh
 ```
 ![pic](https://i.imgur.com/zcAppAY.png)
-- **Check for updates (my msf post-modules only)**<br />
+- **Check for updates**<br />
 
       sudo ./install.sh -u
 
-  - The **-u** (update) script argument will compare the remote repository againts local repository and download/install any of my metasploit 'post-exploitation modules' or resource scripts if any update its available.
+  - The **-u** (update) script argument will compare the remote repository againts local repository version file and download/install any of my metasploit post-exploitation modules or resource scripts if any updates are available.
 
 ---
 <br /><br /><br />
