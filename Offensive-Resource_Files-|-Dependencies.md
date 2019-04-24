@@ -26,7 +26,7 @@
 
       sudo ./install.sh -u
 
-  - The **-u** (update) script argument will compare the remote repository againts local repository version file and download/install any of my metasploit post-exploitation modules or resource scripts if any updates are available.
+  - The **-u** (update) script argument will compare the remote repository againts local repository version file (bin/version) and download/install any of my metasploit post-exploitation modules or resource scripts if any updates are available.
 
 ---
 <br /><br /><br />
