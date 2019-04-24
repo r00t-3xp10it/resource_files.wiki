@@ -13,7 +13,7 @@
 ---
 <br /><br /><br />
 
-## Install dependencies (install.sh)
+## Install ALL dependencies (install.sh)
 ```
   git clone https://github.com/r00t-3xp10it/resource_files.git
   cd resource_files/aux
@@ -33,6 +33,7 @@
 ## Install dependencies (manually)
 - **freevulnsearch.nse (nmap)**
   - **Description:** Nmap script to check for CVE's present in target system
+  - **Resource scripts:** http_CVE.rc ; manage_db.rc ; post_exploitation.rc
 ```
   sudo wget https://raw.githubusercontent.com/OCSAF/freevulnsearch/master/freevulnsearch.nse
   sudo cp freevulnsearch.nse /usr/share/nmap/scripts/freevulnsearch.nse
@@ -43,6 +44,7 @@
 
 - **enum_protections.rb (metasploit)**
   - **Description:** Metasploit post-exploitation module to enumerate target system protections
+  - **Resource scripts:** post_exploitation.rc
 ```
   sudo service postgresql start
   sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/aux/enum_protections.rb
@@ -55,6 +57,7 @@
 
 - **SCRNSAVE_T1180_persistence.rb (metasploit)**
   - **Description:** Metasploit post-exploitation module to persiste a payload in target system
+  - **Resource scripts:** post_exploitation.rc
 ```
   sudo service postgresql start
   sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/aux/SCRNSAVE_T1180_persistence.rb
@@ -67,6 +70,7 @@
 
 - **linux_hostrecon.rb (metasploit)**
   - **Description:** Metasploit post-exploitation module to enumerate target system information
+  - **Resource scripts:** post_exploitation.rc
 ```
   sudo service postgresql start
   sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/aux/linux_hostrecon.rb
