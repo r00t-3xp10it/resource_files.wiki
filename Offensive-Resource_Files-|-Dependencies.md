@@ -5,9 +5,9 @@
 | [brute_force.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/brute_force.rc) | metasploit ; nmap |
 | [mssql_brute.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/mssql_brute.rc) | metasploit ; nmap |
 | [mysql_brute.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/mysql_brute.rc) | metaploit ; nmap |
+| [manage_db.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/manage_db.rc) | metasploit ; nmap |
 | [snmp_exploiter.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/snmp_exploiter.rc) | metasploit ; nmap |
 | [http_CVE.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/http_CVE.rc) | metasploit ; nmap ; freevulnsearch.nse |
-| [manage_db.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/manage_db.rc) | metasploit ; nmap ; freevulnsearch.nse |
 | [post_exploitation.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/post_exploitation.rc) | metasploit ; nmap ; freevulnsearch.nse ; enum_protections.rb ; SCRNSAVE_T1180_persistence.rb ; linux_hostrecon.rb |
 
 ---
@@ -33,7 +33,7 @@
 ## Install dependencies (manually)
 - **freevulnsearch.nse (nmap)**
   - **Description:** Nmap script to check for possible CVE's present in target system.
-  - **Resource scripts that requires it:** http_CVE.rc ; manage_db.rc ; post_exploitation.rc
+  - **Resource scripts that requires it:** http_CVE.rc ; post_exploitation.rc
 ```
   sudo wget https://raw.githubusercontent.com/OCSAF/freevulnsearch/master/freevulnsearch.nse
   sudo cp freevulnsearch.nse /usr/share/nmap/scripts/freevulnsearch.nse
