@@ -28,6 +28,7 @@
 
   - The **-u** (update) script argument will compare the remote repository againts local repository version file (resource_files/bin/version) and download/install any of my metasploit post-exploitation modules or resource scripts if any updates are available.
 
+![pic](http://i65.tinypic.com/2m5hy83.jpg)
 ---
 <br /><br /><br />
 
