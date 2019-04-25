@@ -31,11 +31,11 @@
 ---
 <br /><br /><br />
 
-## Install dependencies (manually)
+## Install dependencies (msf-post-modules - manually)
 - **freevulnsearch.nse (nmap)**
   - **Description:** Nmap script to check for possible CVE's present in target system.
   - **Resource scripts that requires it:** http_CVE.rc ; post_exploitation.rc
-  - **Download/Install instructions (terminal):**
+  - **Download/Install instructions (execute in terminal):**
 ```
   sudo wget https://raw.githubusercontent.com/OCSAF/freevulnsearch/master/freevulnsearch.nse
   sudo cp freevulnsearch.nse /usr/share/nmap/scripts/freevulnsearch.nse
@@ -47,7 +47,7 @@
 - **enum_protections.rb (metasploit)**
   - **Description:** Metasploit post-exploitation module to enumerate target system protections
   - **Resource scripts that requires it:** post_exploitation.rc
-  - **Download/Install instructions (terminal):**
+  - **Download/Install instructions (execute in terminal):**
 ```
   sudo service postgresql start
   sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/aux/enum_protections.rb
@@ -61,7 +61,7 @@
 - **SCRNSAVE_T1180_persistence.rb (metasploit)**
   - **Description:** Metasploit post-exploitation module to persiste a payload in target system
   - **Resource scripts that requires it:** post_exploitation.rc
-  - **Download/Install instructions (terminal):**
+  - **Download/Install instructions (execute in terminal):**
 ```
   sudo service postgresql start
   sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/aux/SCRNSAVE_T1180_persistence.rb
@@ -75,7 +75,7 @@
 - **linux_hostrecon.rb (metasploit)**
   - **Description:** Metasploit post-exploitation module to enumerate target system information
   - **Resource scripts that requires it:** post_exploitation.rc
-  - **Download/Install instructions (terminal):**
+  - **Download/Install instructions (execute in terminal):**
 ```
   sudo service postgresql start
   sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/aux/linux_hostrecon.rb
