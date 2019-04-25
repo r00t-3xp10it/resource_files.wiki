@@ -32,7 +32,7 @@
 ---
 <br /><br /><br />
 
-## Install dependencies (msf-post-modules - manually)
+## Install dependencies (manually)
 - **freevulnsearch.nse (nmap)**
   - **Description:** Nmap script to check for possible CVE's present in target system.
   - **Resource scripts that requires it:** http_CVE.rc ; post_exploitation.rc
