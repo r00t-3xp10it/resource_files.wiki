@@ -93,7 +93,7 @@
   - **Resource scripts that requires it:** geo_location.rc
   - **Download/Install instructions (execute in terminal):**
 ```
-  sudo apt-get install geoip-bin
+  sudo apt-get update && apt-get install geoip-bin
 ```
 ---
 <br /><br />
