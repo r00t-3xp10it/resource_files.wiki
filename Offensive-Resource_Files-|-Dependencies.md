@@ -85,6 +85,16 @@
   sudo cp linux_hostrecon.rb $path/linux_hostrecon.rb
   sudo msfconsole -q -x 'db_status;reload_all;exit -y'
 ```
+
+<br />
+
+- **install geoiplookup (geo_location.rc)**
+  - **Description:** geoiplookup package its used to find the geolocation of IP address(s) (WAN)
+  - **Resource scripts that requires it:** geo_location.rc
+  - **Download/Install instructions (execute in terminal):**
+```
+  sudo apt-get install geoip-bin
+```
 ---
 <br /><br />
 
