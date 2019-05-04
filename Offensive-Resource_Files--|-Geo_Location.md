@@ -16,6 +16,7 @@ geolocation of all hosts present in msf database. (curl will provide more detail
   - Geolocate hosts beeing offline using geoiplookup native database.dat<br />
     '**(when none networks are available)'**.
 
+<br />
 
 - **Resource Script Limitations:**
   - This resource script only resolves ip address. (not domain names).
@@ -24,6 +25,7 @@ geolocation of all hosts present in msf database. (curl will provide more detail
   - Resolving your **internal** ip addr to **external** requires the use of **'dig'** package
   - This resource script can **NOT** be run on **meterpreter** prompt because ERB its not accepted.
 
+<br />
 
 - **Why not use online websites for that?**
   - Most geo-location webservers uses http or User-Agent headers packets.<br />
