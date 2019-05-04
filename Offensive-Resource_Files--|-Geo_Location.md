@@ -56,16 +56,18 @@ Resolving **internal ip** to **external** and geolocation it
 
 <br />
 
-[DESCRIPTION](https://raw.githubusercontent.com/r00t-3xp10it/resource_files/wiki/ofensive_scripts_geo_location#DESCRIPTION)
-[DOWNLOAD/INSTALLATION](https://raw.githubusercontent.com/r00t-3xp10it/resource_files/wiki/ofensive_scripts_geo_location#DOWNLOAD)
-[SOME SYNTAX EXAMPLES](https://raw.githubusercontent.com/r00t-3xp10it/resource_files/wiki/ofensive_scripts_geo_location#SYNTAX)
-[METASPLOIT CORE USEFULL COMMANDS](https://raw.githubusercontent.com/r00t-3xp10it/resource_files/wiki/ofensive_scripts_geo_location#CORE)
+### INDEX
+
+[1] [DESCRIPTION](https://raw.githubusercontent.com/r00t-3xp10it/resource_files/wiki/ofensive_scripts_geo_location#DESCRIPTION)<br />
+[2] [DOWNLOAD/INSTALLATION](https://raw.githubusercontent.com/r00t-3xp10it/resource_files/wiki/ofensive_scripts_geo_location#DOWNLOAD)<br />
+[3] [SOME SYNTAX EXAMPLES](https://raw.githubusercontent.com/r00t-3xp10it/resource_files/wiki/ofensive_scripts_geo_location#SYNTAX)<br />
+[4] [METASPLOIT CORE USEFULL COMMANDS](https://raw.githubusercontent.com/r00t-3xp10it/resource_files/wiki/ofensive_scripts_geo_location#CORE)<br />
 
 ---
 
 <br />
 
-### DOWNLOAD/INSTALLATION
+### DOWNLOAD - INSTALLATION
 
 - Download resource script (wget)
 
@@ -165,6 +167,7 @@ db_import /root/database_Exercise.xml
 ```
 
 [Jump to beggining](https://raw.githubusercontent.com/r00t-3xp10it/resource_files/wiki/ofensive_scripts_geo_location#DESCRIPTION)
+
 ---
 
 <br />
