@@ -52,7 +52,7 @@ Resolving **internal ip** to **external** and geolocation it
 | Metasploit | [Rapid7](http://blablabla) | yes | core |
 | geoip-bin | sudo apt-get install geoip-bin | no | geolocation (default) |
 | curl (native) | sudo apt-get install curl | no | geolocation (advanced) |
-| dig (native) | sudo apt-get install dig | no | resolve your internal ip to external ip |
+| dig (native) | sudo apt-get install dig | no | resolver internal ip to external ip |
 
 <br />
 
