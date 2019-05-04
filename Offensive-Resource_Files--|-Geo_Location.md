@@ -38,10 +38,10 @@ Geolocation using **geoiplookup** package
 ![pic](http://i64.tinypic.com/jv3znp.png)
 
 Geolocation using **curl ipinfo.io** package
-![pic](http://i68.tinypic.com/280e4y.png)
+![pic](http://i66.tinypic.com/2ih1po6.png)
 
 Resolving **internal ip** to **external** and geolocation it
-![pic](http://i66.tinypic.com/2ih1po6.png)
+![pic](http://i68.tinypic.com/280e4y.png)
 
 <br />
 
