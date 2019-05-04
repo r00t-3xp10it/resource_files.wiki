@@ -64,11 +64,11 @@ Import a **list of hosts** to be added to database and geolocate db hosts.
 
 ### INDEX
 
-[1] [DESCRIPTION](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#description)<br />
-[2] [DEPENDENCIES](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#script-dependencies)<br />
-[3] [DOWNLOAD-INSTALLATION](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#download---installation)<br />
-[4] [SOME SYNTAX EXAMPLES](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#some-syntax-examples)<br />
-[5] [METASPLOIT CORE USEFULL COMMANDS](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#metasploit-core-usefull-commands)<br />
+[1] [Description](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#description)<br />
+[2] [Dependencies](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#script-dependencies)<br />
+[3] [Download-Installation](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#download---installation)<br />
+[4] [Some Syntax Examples](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#some-syntax-examples)<br />
+[5] [Metasploit Core Usefull Commands](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#metasploit-core-usefull-commands)<br />
 
 ---
 
@@ -141,7 +141,7 @@ msfconsole -q -x 'setg RESOLVER true;setg USE_CURL true;resource geo_location.rc
 
 ```
 sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/bin/database_Exercise.xml
-msfconsole -q -x 'db_import database_Exercise.xml;resource geo_location.rc'
+msfconsole -q -x 'setg TXT_IMPORT bin/remote_hosts.txt;resource geo_location.rc'
 ```
 [i] [Jump to beggining](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#description)
 
