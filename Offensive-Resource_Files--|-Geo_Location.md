@@ -58,10 +58,10 @@ Resolving **internal ip** to **external** and geolocation it
 
 ### INDEX
 
-[1] [DESCRIPTION](https://raw.githubusercontent.com/r00t-3xp10it/resource_files/wiki/ofensive_scripts_geo_location#DESCRIPTION)<br />
-[2] [DOWNLOAD/INSTALLATION](https://raw.githubusercontent.com/r00t-3xp10it/resource_files/wiki/ofensive_scripts_geo_location#DOWNLOAD)<br />
-[3] [SOME SYNTAX EXAMPLES](https://raw.githubusercontent.com/r00t-3xp10it/resource_files/wiki/ofensive_scripts_geo_location#SYNTAX)<br />
-[4] [METASPLOIT CORE USEFULL COMMANDS](https://raw.githubusercontent.com/r00t-3xp10it/resource_files/wiki/ofensive_scripts_geo_location#CORE)<br />
+[1] [DESCRIPTION](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#description)<br />
+[2] [DOWNLOAD-INSTALLATION](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#download---installation)<br />
+[3] [SOME SYNTAX EXAMPLES](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#some-syntax-examples)<br />
+[4] [METASPLOIT CORE USEFULL COMMANDS](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#metasploit-core-usefull-commands)<br />
 
 ---
 
@@ -166,7 +166,7 @@ workspace -d redteam
 db_import /root/database_Exercise.xml
 ```
 
-[Jump to beggining](https://raw.githubusercontent.com/r00t-3xp10it/resource_files/wiki/ofensive_scripts_geo_location#DESCRIPTION)
+[i] [Jump to beggining](https://raw.githubusercontent.com/r00t-3xp10it/resource_files/wiki/ofensive_scripts_geo_location#DESCRIPTION)
 
 ---
 
