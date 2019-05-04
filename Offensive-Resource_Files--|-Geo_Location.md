@@ -59,9 +59,10 @@ Resolving **internal ip** to **external** and geolocation it
 ### INDEX
 
 [1] [DESCRIPTION](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#description)<br />
-[2] [DOWNLOAD-INSTALLATION](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#download---installation)<br />
-[3] [SOME SYNTAX EXAMPLES](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#some-syntax-examples)<br />
-[4] [METASPLOIT CORE USEFULL COMMANDS](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#metasploit-core-usefull-commands)<br />
+[2] [DEPENDENCIES](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#script-dependencies)<br />
+[3] [DOWNLOAD-INSTALLATION](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#download---installation)<br />
+[4] [SOME SYNTAX EXAMPLES](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#some-syntax-examples)<br />
+[5] [METASPLOIT CORE USEFULL COMMANDS](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#metasploit-core-usefull-commands)<br />
 
 ---
 
