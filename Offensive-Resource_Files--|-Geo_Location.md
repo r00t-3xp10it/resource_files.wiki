@@ -47,12 +47,12 @@ Resolving **internal ip** to **external** and geolocation it
 
 ### SCRIPT DEPENDENCIES
 
-| Dependencies | Installation | requiered |
-|--|--|--|
-| Metasploit | [Rapid7](http://blablabla) | yes |
-| geoip-bin | sudo apt-get install geoip-bin | no |
-| curl (native) | sudo apt-get install curl | no |
-| dig (native) | sudo apt-get install dig | no |
+| Dependencies | Installation | Requiered | Function |
+|--|--|--|--|
+| Metasploit | [Rapid7](http://blablabla) | yes | core |
+| geoip-bin | sudo apt-get install geoip-bin | no | geolocation (default) |
+| curl (native) | sudo apt-get install curl | no | geolocation (advanced) |
+| dig (native) | sudo apt-get install dig | no | resolve your internal ip to external ip |
 
 <br />
 
