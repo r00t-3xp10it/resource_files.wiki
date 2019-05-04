@@ -13,7 +13,7 @@ geolocation of all hosts present in msf database. (curl will provide more detail
   - Import (txt_import) a list of hosts to be added to database and auto geolocate hosts.
   - Add hosts to msf database using **'RHOSTS'** global var and scan all hosts for geolocations.
   - Resolve your **internal** ip addr to **external**, add it to db and scan all hosts for geolocations.
-  - Geolocate hosts beeing offline using geoiplookup native database.dat
+  - Geolocate hosts beeing offline using geoiplookup native database.dat<br />
     '**(when none network its available)'**.
 
 
