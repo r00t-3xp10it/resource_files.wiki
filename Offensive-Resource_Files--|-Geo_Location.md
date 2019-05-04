@@ -32,6 +32,7 @@ geolocation of all hosts present in msf database. (curl will provide more detail
   - Geoiplookup installs a local database.dat that allow us to geolocate beeing offline.<br />
     **'Using webservers to geolocate allways requires an active network connection'**
 
+<br />
 
 Geolocation using **geoiplookup** package
 ![pic](http:blababbaba/haga/art1.png)
@@ -39,7 +40,7 @@ Geolocation using **geoiplookup** package
 Geolocation using **curl ipinfo.io** package
 ![pic](http:blababbaba/haga/art2.png)
 
-Resolving internal ip to external and geolocation
+Resolving **internal ip** to **external** and geolocation it
 ![pic](http:blababbaba/haga/art3.png)
 
 <br />
