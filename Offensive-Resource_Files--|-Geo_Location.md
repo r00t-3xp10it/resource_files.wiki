@@ -8,12 +8,12 @@ geolocation of all hosts present in msf database. (curl will provide more detail
 
 
 - **This resource script allow users to:**
-  - Geo-Locate ip addr using geoiplookup or curl ipinfo.io resolver methods.
+  - Geo-Locate ip addr(s) using geoiplookup or curl ipinfo.io resolver methods.
   - Geo-Locate auto **multiple-hosts** present in current database (workspace).
-  - Import (txt_import) a list of hosts to be added to database and auto geolocate hosts.
+  - Import (**txt_import**) a list of hosts to be added to database and auto geolocate hosts.
   - Add hosts to msf database using **'RHOSTS'** global var and scan all hosts for geolocations.
   - Resolve your **internal** ip addr to **external**, add it to db and scan all hosts for geolocations.
-  - Geolocate hosts beeing offline using geoiplookup native database.dat<br />
+  - Geolocate hosts beeing offline using geoiplookup native database.dat file.<br />
     '**(when none networks are available)'**.
 
 <br />
@@ -46,7 +46,7 @@ Geolocation using **curl ipinfo.io** package
 Resolving **internal ip** to **external** and geolocate it
 ![pic](http://i68.tinypic.com/280e4y.png)
 
-Import a **list of hosts** to be added to database and geolocate hosts.
+Import a **list of hosts** to be added to database and geolocate db hosts.
 ![pic](http://i66.tinypic.com/2hr1if4.png)
 
 <br />
