@@ -8,7 +8,6 @@
 | [mssql_brute.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/mssql_brute.rc) | metasploit ; nmap |
 | [mysql_brute.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/mysql_brute.rc) | metaploit ; nmap |
 | [snmp_exploiter.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/snmp_exploiter.rc) | metasploit ; nmap |
-| [geo_location](https://github.com/r00t-3xp10it/resource_files/blob/master/geo_location.rc) | metasploit ; geoip-bin |
 | [http_CVE.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/http_CVE.rc) | metasploit ; nmap ; freevulnsearch.nse |
 | [geo_location.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/geo_location.rc) | metasploit ; nmap ; (geoiplookup OR: curl ipinfo) |
 | [post_exploitation.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/post_exploitation.rc) | metasploit ; nmap ; freevulnsearch.nse ; enum_protections.rb ; SCRNSAVE_T1180_persistence.rb ; linux_hostrecon.rb |
