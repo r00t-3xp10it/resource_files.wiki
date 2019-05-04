@@ -140,7 +140,7 @@ msfconsole -q -x 'setg RESOLVER true;setg USE_CURL true;resource geo_location.rc
 - Import **remote_hosts.txt** to current database and scan all db hosts for geolocations
 
 ```
-sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/bin/database_Exercise.xml
+sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/bin/remote_hosts.txt
 msfconsole -q -x 'setg TXT_IMPORT bin/remote_hosts.txt;resource geo_location.rc'
 ```
 [i] [Jump to beggining](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#description)
