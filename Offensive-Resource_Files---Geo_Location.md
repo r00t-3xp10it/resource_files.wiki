@@ -26,12 +26,12 @@ geolocation of all hosts present in msf database. (curl will provide more detail
 
 
 - **Why not use online websites for that?**
-  - Most geo-location webservers uses http or User-Agent headers packets.
-    **This script relays on DNS servers to retry hosts geo-locations (fast-reliable)**
-  - Geo-location websites does not allow us to auto-scan multiple hosts at once.
-    **This script allow us to geolocate multiple ip address added or in db at once**
-  - Geoiplookup installs a local database.dat that allow us to geolocate beeing offline.
-    **Using webservers to geolocate allways requires an active network connection**
+  - Most geo-location webservers uses http or User-Agent headers packets.<br />
+    **'This script relays on DNS servers to retry hosts geo-locations (fast-reliable)'**
+  - Geo-location websites does not allow us to auto-scan multiple hosts at once.<br />
+    **'This script allow us to geolocate multiple ip address added or in db at once'**
+  - Geoiplookup installs a local database.dat that allow us to geolocate beeing offline.<br />
+    **'Using webservers to geolocate allways requires an active network connection'**
 
 
 Geolocation using **geoiplookup** package
@@ -45,14 +45,14 @@ Resolving internal ip to external and geolocation
 
 <br />
 
-### DEPENDENCIES
+### SCRIPT DEPENDENCIES
 
-|--|--|
-| Dependencies | Installation |
-| Metasploit | [Rapid7](http://blablabla) |
-| geoip-bin | sudo apt-get install geoip-bin |
-| curl (native) | sudo apt-get install curl |
-| dig (native) | sudo apt-get install dig |
+| Dependencies | Installation | requiered |
+|--|--|--|
+| Metasploit | [Rapid7](http://blablabla) | yes |
+| geoip-bin | sudo apt-get install geoip-bin | no |
+| curl (native) | sudo apt-get install curl | no |
+| dig (native) | sudo apt-get install dig | no |
 
 <br />
 
