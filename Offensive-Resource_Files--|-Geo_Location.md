@@ -81,6 +81,7 @@ sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/g
 ```
 sudo service postgresql start
 ```
+[i] [Jump to beggining](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#description)
 
 ---
 
@@ -136,6 +137,7 @@ msfconsole -q -x 'setg RESOLVER true;setg USE_CURL true;resource geo_location.rc
 sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/bin/database_Exercise.xml
 msfconsole -q -x 'db_import database_Exercise.xml;resource geo_location.rc'
 ```
+[i] [Jump to beggining](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#description)
 
 ---
 
