@@ -53,9 +53,9 @@ Import a list of hosts to be added to database and geolocate hosts.
 | Dependencies | Installation | Requiered | Function |
 |--|--|--|--|
 | Metasploit | [Rapid7](http://blablabla) | yes | core |
-| geoip-bin | sudo apt-get install geoip-bin | no | geolocation (default) |
-| curl (native) | sudo apt-get install curl | no | geolocation (advanced) |
-| dig (native) | sudo apt-get install dig | no | resolve internal to external ip |
+| geoip-bin | sudo apt-get install geoip-bin | optional | geolocation (default) |
+| curl (native) | sudo apt-get install curl | optional | geolocation (advanced) |
+| dig (native) | sudo apt-get install dig | optional | resolve internal to external ip |
 
 <br />
 
