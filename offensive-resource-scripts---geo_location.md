@@ -1,0 +1,173 @@
+## Ofensive scripts - geo_location.rc
+
+![pic](http:blababbaba/haga/art0.png)
+
+<br />
+
+### DESCRIPTION
+geo_location.rc requires **geoiplookup** (geoip-bin) or **curl** (ipinfo.io) packages to retrieve the
+geolocation of all hosts present in msf database. (curl will provide more detailed geolocation reports).
+
+
+- **This resource script allow users to:**
+  - Geo-Locate using geoiplookup or curl ipinfo.io resolver methods.
+  - Geo-Locate auto **multiple-hosts** present in current database (workspace).
+  - Import (txt_import) a list of hosts to be added to database and auto geolocate hosts.
+  - Add hosts to current database using **'RHOSTS'** global var and scan all hosts for geolocations.
+  - Resolve your **internal** ip addr to **external**, add it to db and scan all hosts for geolocations.
+  - Geolocate hosts beeing offline using geoiplookup native database.dat (when none network its available).
+
+
+- **Resource Script Limitations:**
+  - The **Geo-Location** function its only possible on **EXTERNAL** ip address(s).
+  - This resource script requires the msf database to be **connected to postgresql**.
+  - Resolving your **internal** ip addr to **external** requires the use of **'dig'** package
+  - This resource script can **NOT** be run on **meterpreter** prompt because ERB its not accepted.
+
+
+- **Why not use online websites for that?**
+  - Most geo-location webservers uses http or User-Agent headers packets.
+    **This script relays on DNS servers to retry hosts geo-locations (fast-reliable)**
+  - Geo-location websites does not allow us to auto-scan multiple hosts at once.
+    **This script allow us to geolocate multiple ip address added or in db at once**
+  - Geoiplookup installs a local database.dat that allow us to geolocate beeing offline.
+    **Using webservers to geolocate allways requires an active network connection**
+
+
+Geolocation using **geoiplookup** package
+![pic](http:blababbaba/haga/art1.png)
+
+Geolocation using **curl ipinfo.io** package
+![pic](http:blababbaba/haga/art2.png)
+
+Resolving internal ip to external and geolocation
+![pic](http:blababbaba/haga/art3.png)
+
+<br />
+
+### DEPENDENCIES
+
+|--|--|
+| Dependencies | Installation |
+| Metasploit | [Rapid7](http://blablabla) |
+| geoip-bin | sudo apt-get install geoip-bin |
+| curl (native) | sudo apt-get install curl |
+| dig (native) | sudo apt-get install dig |
+
+<br />
+
+[DESCRIPTION](https://raw.githubusercontent.com/r00t-3xp10it/resource_files/wiki/ofensive_scripts_geo_location#DESCRIPTION)
+[DOWNLOAD/INSTALLATION](https://raw.githubusercontent.com/r00t-3xp10it/resource_files/wiki/ofensive_scripts_geo_location#DOWNLOAD)
+[SOME SYNTAX EXAMPLES](https://raw.githubusercontent.com/r00t-3xp10it/resource_files/wiki/ofensive_scripts_geo_location#SYNTAX)
+[METASPLOIT CORE USEFULL COMMANDS](https://raw.githubusercontent.com/r00t-3xp10it/resource_files/wiki/ofensive_scripts_geo_location#CORE)
+
+---
+
+<br />
+
+### DOWNLOAD/INSTALLATION
+
+- Download resource script (wget)
+
+```
+sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/geo_location.rc
+```
+
+- Start postgresql service (local)
+
+```
+sudo service postgresql start
+```
+
+---
+
+<br />
+
+### SOME SYNTAX EXAMPLES
+
+- Scan current msf database hosts using 'GEOIPLOOKUP' package
+
+```
+msfconsole -q -x 'resource geo_location.rc'
+```
+
+- Scan current database hosts using 'CURL' package
+
+```
+msfconsole -q -x 'setg USE_CURL true;resource geo_location.rc'
+```
+
+- Set geoiplookup package installation absoluct path and scan database for geolocations
+
+```
+msfconsole -q -x 'setg GEOIP_PATH /usr/bin/geoiplookup;resource geo_location.rc'
+```
+
+- Add multiple hosts to database and scan for there geolocations (GEOIPLOOKUP)
+
+```
+msfconsole -q -x 'setg RHOSTS 162.246.22.133 185.99.212.190;resource geo_location.rc'
+```
+
+- Add multiple hosts to database and scan for there geolocations (CURL)
+
+```
+msfconsole -q -x 'setg RHOSTS 162.246.22.133 185.99.212.190;setg USE_CURL true;resource geo_location.rc'
+```
+
+- Resolve internal ip addr to extenal ip and scan for is geolocation (GEOIPLOOKUP)
+
+```
+msfconsole -q -x 'setg RESOLVER true;resource geo_location.rc'
+```
+
+- Resolve internal ip addr to external ip and scan for is geolocation (CURL)
+
+```
+msfconsole -q -x 'setg RESOLVER true;setg USE_CURL true;resource geo_location.rc'
+```
+
+- Add database_Exercise.xml to current database and scan all db hosts for geolocations
+
+```
+sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/bin/database_Exercise.xml
+msfconsole -q -x 'db_import database_Exercise.xml;resource geo_location.rc'
+```
+
+---
+
+<br />
+
+### METASPLOIT CORE USEFULL COMMANDS
+
+- Remove all hosts from current database (workspace)
+
+```
+hosts -d
+```
+
+- Work in a diferent workspace database (redteam)
+
+```
+workspace -a redteam
+```
+
+- Delete workspace database (redteam)
+
+```
+workspace -d redteam
+```
+
+- Add database_Exercise.xml hosts file to current workspace
+
+```
+db_import /root/database_Exercise.xml
+```
+
+[Jump to beggining](https://raw.githubusercontent.com/r00t-3xp10it/resource_files/wiki/ofensive_scripts_geo_location#DESCRIPTION)
+---
+
+<br />
+
+#### Suspicious Shell Activity - redteam @2019
+https://github.com/r00t-3xp10it/resource_files/master
