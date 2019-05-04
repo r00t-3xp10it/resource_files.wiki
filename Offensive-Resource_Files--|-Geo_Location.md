@@ -166,7 +166,7 @@ workspace -d redteam
 db_import /root/database_Exercise.xml
 ```
 
-[i] [Jump to beggining](https://raw.githubusercontent.com/r00t-3xp10it/resource_files/wiki/ofensive_scripts_geo_location#DESCRIPTION)
+[i] [Jump to beggining](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#description)
 
 ---
 
