@@ -1,5 +1,3 @@
-## Ofensive scripts - geo_location.rc
-
 ![pic](http:blababbaba/haga/art0.png)
 
 <br />
