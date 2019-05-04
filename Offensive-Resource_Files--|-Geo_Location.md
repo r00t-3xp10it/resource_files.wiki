@@ -40,8 +40,11 @@ Geolocation using **geoiplookup** package
 Geolocation using **curl ipinfo.io** package
 ![pic](http://i66.tinypic.com/2ih1po6.png)
 
-Resolving **internal ip** to **external** and geolocation it
+Resolving **internal ip** to **external** and geolocate it
 ![pic](http://i68.tinypic.com/280e4y.png)
+
+Import a list of hosts to be added to database and geolocate hosts.
+![pic](http://i66.tinypic.com/2hr1if4.png)
 
 <br />
 
