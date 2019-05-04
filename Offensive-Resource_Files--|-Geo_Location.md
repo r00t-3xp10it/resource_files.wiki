@@ -1,4 +1,4 @@
-![pic](http:blababbaba/haga/art0.png)
+![pic](http://i66.tinypic.com/2rypnbk.png)
 
 <br />
 
@@ -35,13 +35,13 @@ geolocation of all hosts present in msf database. (curl will provide more detail
 <br />
 
 Geolocation using **geoiplookup** package
-![pic](http:blababbaba/haga/art1.png)
+![pic](http://i64.tinypic.com/jv3znp.png)
 
 Geolocation using **curl ipinfo.io** package
-![pic](http:blababbaba/haga/art2.png)
+![pic](http://i68.tinypic.com/280e4y.png)
 
 Resolving **internal ip** to **external** and geolocation it
-![pic](http:blababbaba/haga/art3.png)
+![pic](http://i66.tinypic.com/2ih1po6.png)
 
 <br />
 
