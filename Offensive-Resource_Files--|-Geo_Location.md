@@ -137,7 +137,7 @@ msfconsole -q -x 'setg RESOLVER true;resource geo_location.rc'
 msfconsole -q -x 'setg RESOLVER true;setg USE_CURL true;resource geo_location.rc'
 ```
 
-- Add database_Exercise.xml to current database and scan all db hosts for geolocations
+- Import **remote_hosts.txt** to current database and scan all db hosts for geolocations
 
 ```
 sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/bin/database_Exercise.xml
