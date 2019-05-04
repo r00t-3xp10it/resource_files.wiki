@@ -182,4 +182,6 @@ db_import /root/database_Exercise.xml
 <br />
 
 #### Suspicious Shell Activity - redteam @2019
-Official Repository: https://github.com/r00t-3xp10it/resource_files
+Official Repository: https://github.com/r00t-3xp10it/resource_files<br />
+Wiki Pages: https://github.com/r00t-3xp10it/resource_files/wiki<br />
+Report bugs: https://github.com/r00t-3xp10it/resource_files/issues<br />
