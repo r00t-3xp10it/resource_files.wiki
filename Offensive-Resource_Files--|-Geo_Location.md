@@ -3,7 +3,7 @@
 <br />
 
 ### DESCRIPTION
-geo_location.rc requires **geoiplookup** (geoip-bin) or **curl** (ipinfo.io) packages to retrieve the
+[geo_location.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/geo_location.rc) requires **geoiplookup** (geoip-bin) or **curl** (ipinfo.io) packages to retrieve the
 geolocation of all hosts present in msf database. (curl will provide more detailed geolocation reports).
 
 
