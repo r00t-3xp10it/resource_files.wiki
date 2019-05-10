@@ -40,11 +40,11 @@ geolocation of all hosts present in msf database. (curl will provide more detail
 Geolocation using **geoiplookup** package
 ![pic](http://i64.tinypic.com/jv3znp.png)
 
-Geolocation using **geoiplookup** package and **mellissa** URLs
+Geolocation using **geoiplookup** package and **melissa** URLs
 ![pic](http://i63.tinypic.com/331opwi.png)
 
 Geolocation using **curl ipapi.co** package
-![pic](http://i66.tinypic.com/2ih1po6.png)
+![pic](http://i63.tinypic.com/2rg2exi.png)
 
 Resolving **internal ip** to **external** and geolocate it
 ![pic](http://i68.tinypic.com/280e4y.png)
