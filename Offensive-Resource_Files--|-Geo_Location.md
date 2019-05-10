@@ -3,12 +3,12 @@
 <br />
 
 ### DESCRIPTION
-[geo_location.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/geo_location.rc) requires **geoiplookup** (geoip-bin) or **curl** (ipinfo.io) packages to retrieve the
+[geo_location.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/geo_location.rc) requires **geoiplookup** (geoip-bin) or **curl** (ipapi.co) packages to retrieve the
 geolocation of all hosts present in msf database. (curl will provide more detailed geolocation reports).
 
 
 - **This resource script allow users to:**
-  - Geo-Locate ip addr(s) using geoiplookup or curl ipinfo.io resolver methods.
+  - Geo-Locate ip addr(s) using geoiplookup or curl ipapi.co resolver methods.
   - Geo-Locate auto **multiple-hosts** present in current database (workspace).
   - Import (**txt_import**) a list of hosts to be added to database and auto geolocate hosts.
   - Add hosts to msf database using **'RHOSTS'** global var and scan all hosts for geolocations.
@@ -40,7 +40,10 @@ geolocation of all hosts present in msf database. (curl will provide more detail
 Geolocation using **geoiplookup** package
 ![pic](http://i64.tinypic.com/jv3znp.png)
 
-Geolocation using **curl ipinfo.io** package
+Geolocation using **geoiplookup** package and **mellissa** URLs
+![pic](http://i63.tinypic.com/331opwi.png)
+
+Geolocation using **curl ipapi.co** package
 ![pic](http://i66.tinypic.com/2ih1po6.png)
 
 Resolving **internal ip** to **external** and geolocate it
