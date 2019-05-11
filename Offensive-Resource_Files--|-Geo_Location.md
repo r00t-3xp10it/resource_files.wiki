@@ -40,7 +40,7 @@ geolocation of all hosts present in msf database. (curl will provide more detail
 Geolocation using **geoiplookup** package
 ![pic](http://i64.tinypic.com/jv3znp.png)
 
-Geolocation using **geoiplookup** package and **ip-tracker.org** URLs
+Geolocation using **geoiplookup** package and **ip-tracker.org** website (google maps)
 ![pic](http://i68.tinypic.com/255jpc9.png)
 
 Geolocation using **curl ipapi.co** package
