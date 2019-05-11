@@ -22,7 +22,7 @@ geolocation of all hosts present in msf database. (curl will provide more detail
   - This resource script only resolves ip address. (not domain names).
   - The **Geo-Location** function its only possible on **EXTERNAL** ip address(s).
   - This resource script requires the msf database to be **connected to postgresql**.
-  - Resolving your **internal** ip addr to **external** requires the use of **'dig'** package
+  - Resolving your **internal** ip addr to **external** requires the use of **['dig'](https://github.com/r00t-3xp10it/resource_files/wiki/Offensive-Resource_Files--%7C-Geo_Location#script-dependencies)** package
   - This resource script can **NOT** be run on **meterpreter** prompt because ERB its not accepted.
 
 <br />
