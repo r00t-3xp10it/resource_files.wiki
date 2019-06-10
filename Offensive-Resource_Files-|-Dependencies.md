@@ -11,6 +11,7 @@
 | [http_CVE.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/http_CVE.rc) | metasploit ; nmap ; freevulnsearch.nse |
 | [geo_location.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/geo_location.rc) | metasploit ; geoiplookup (OR: curl ipapi.co) |
 | [post_exploitation.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/post_exploitation.rc) | metasploit ; nmap ; freevulnsearch.nse ; enum_protections.rb ; SCRNSAVE_T1180_persistence.rb ; linux_hostrecon.rb |
+| [ms17_010.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/ms17_010.rc) | metasploit ; nmap |
 
 ---
 <br /><br /><br />
