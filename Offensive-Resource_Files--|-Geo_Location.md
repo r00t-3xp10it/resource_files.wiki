@@ -85,6 +85,12 @@ Import a **list of hosts** to be added to database and geolocate db hosts.
 sudo wget https://raw.githubusercontent.com/r00t-3xp10it/resource_files/master/geo_location.rc
 ```
 
+- make working logs directory
+
+```
+sudo mkdir logs
+```
+
 - Start postgresql service (local)
 
 ```
