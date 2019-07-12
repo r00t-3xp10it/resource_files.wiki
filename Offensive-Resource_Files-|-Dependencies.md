@@ -6,6 +6,9 @@
 | [brute_force.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/brute_force.rc) | metasploit ; nmap 
 | [manage_db.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/manage_db.rc) | metasploit ; nmap ||
 | [mssql_brute.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/mssql_brute.rc) | metasploit ; nmap |
+| [telnet_brute.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/mssql_brute.rc) | metasploit ; nmap |
+| [ssh_brute.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/mssql_brute.rc) | metasploit ; nmap |
+| [postgres_brute.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/mssql_brute.rc) | metasploit ; nmap |
 | [mysql_brute.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/mysql_brute.rc) | metaploit ; nmap |
 | [snmp_exploiter.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/snmp_exploiter.rc) | metasploit ; nmap |
 | [ms17_010.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/ms17_010.rc) | metasploit ; nmap |
