@@ -15,6 +15,7 @@
 | [winrm_brute.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/winrm_brute.rc) | metasploit ; nmap |
 | [http_CVE.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/http_CVE.rc) | metasploit ; nmap ; freevulnsearch.nse |
 | [geo_location.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/geo_location.rc) | metasploit ; geoiplookup (OR: curl ipapi.co) |
+| [mass_exploiter.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/mass_exploiter.rc) | metasploit ; nmap ; geoiplookup |
 | [post_exploitation.rc](https://github.com/r00t-3xp10it/resource_files/blob/master/post_exploitation.rc) | metasploit ; nmap ; freevulnsearch.nse ; enum_protections.rb ; SCRNSAVE_T1180_persistence.rb ; linux_hostrecon.rb |
 
 ---
